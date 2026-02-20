@@ -1,8 +1,8 @@
 package fes.carlos.iniciodesesionv1.models;
 
 public class InicioDeSesionModel {
-    String usuario;
-    String contrasena;
+    private String usuario;
+    private String contrasena;
 
     public InicioDeSesionModel(String usuario, String contrasena) {
         this.usuario = usuario;
